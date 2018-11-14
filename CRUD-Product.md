@@ -18,7 +18,7 @@
 
 ***
 
-### GET /products?keyword="*"  * = category_id
+### GET /products?category="*"  * = category_name
     request: {
             -  
     }response: {
