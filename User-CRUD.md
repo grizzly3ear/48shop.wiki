@@ -16,3 +16,11 @@
     response: {
           User: {}
     }
+
+### POST /profile
+    request: {
+          User: {}
+    }
+    response: {
+          OmiseToken: {}
+    }
